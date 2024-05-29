@@ -1,7 +1,4 @@
-## Export ThatsMyBIS data
+## Get started with EVCP Tooltips
 
-link
-
-## In-game configuration
-
-link
+[Export ThatsMyBis data](https://github.com/Bhahlou/EVCP_Tooltips/wiki/Export-ThatsMyBIS-data)
+[In-game configuration](link)
