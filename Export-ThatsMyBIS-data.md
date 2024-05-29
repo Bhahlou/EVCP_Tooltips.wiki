@@ -12,4 +12,4 @@ Select All using `Ctrl+A`
 
 ![image](https://github.com/Bhahlou/EVCP_Tooltips/assets/114391541/7b4faa95-4e4b-4647-9823-392660f20ca4)
 
-EVCP Tooltips import is described [here](link)
+EVCP Tooltips import is described [here](https://github.com/Bhahlou/EVCP_Tooltips/wiki/Import-ThatsMyBIS-data-in-EVCP-Tooltips)
