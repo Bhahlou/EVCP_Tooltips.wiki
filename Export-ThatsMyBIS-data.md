@@ -8,3 +8,8 @@ Go to `Loot Received, WIshlists, Prios, and Notes` section, then click on `View 
 
 ![image](https://github.com/Bhahlou/EVCP_Tooltips/assets/114391541/7a092162-1bae-48ee-b331-7c7310b4814d)
 
+Select All using `Ctrl+A`
+
+![image](https://github.com/Bhahlou/EVCP_Tooltips/assets/114391541/7b4faa95-4e4b-4647-9823-392660f20ca4)
+
+EVCP Tooltips import is described [here](link)
